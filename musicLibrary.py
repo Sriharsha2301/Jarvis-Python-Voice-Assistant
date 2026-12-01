@@ -1,0 +1,10 @@
+music={
+    "singari":"https://www.youtube.com/watch?v=Ja7Yz0MPbwI&list=RDJa7Yz0MPbwI&start_radio=1",
+    "adhidhasuprise":"https://www.youtube.com/watch?v=X2G8YEYKI38&list=RDX2G8YEYKI38&start_radio=1",
+    "chuttamalle":"https://www.youtube.com/watch?v=5vsOv_bcnhs&list=PLkuqa-J_tSlTXcyOdLUYnglsmeTY8pd5d",
+    "gulabikallu":"https://www.youtube.com/watch?v=5vsOv_bcnhs&list=PLkuqa-J_tSlTXcyOdLUYnglsmeTY8pd5d",
+    "pilichina":"https://www.youtube.com/watch?v=_QwXjd_1plk&list=RD_QwXjd_1plk&start_radio=1",
+    "paro":"https://www.youtube.com/watch?v=DxsDekHDKXo&list=RDDxsDekHDKXo&start_radio=1",
+    "sahibha":"https://www.youtube.com/watch?v=n2dVFdqMYGA&list=RDn2dVFdqMYGA&start_radio=1",
+    "areremanasa":"https://www.youtube.com/watch?v=Xc4veW5wF48&list=RDXc4veW5wF48&start_radio=1"
+}
