@@ -1,4 +1,4 @@
-\# Jarvis – Python Voice Assistant
+ Jarvis – Python Voice Assistant
 
 
 
@@ -6,7 +6,7 @@ A personal voice assistant built using Python that can interact with users throu
 
 
 
-\## Features
+Features
 
 
 
@@ -26,7 +26,7 @@ A personal voice assistant built using Python that can interact with users throu
 
 
 
-\## Tech Stack
+Tech Stack
 
 
 
@@ -44,11 +44,10 @@ A personal voice assistant built using Python that can interact with users throu
 
 
 
-\## Project Structure
+ Project Structure
 
 
 
-```text
 
 Jarvis-Python-Voice-Assistant/
 
@@ -74,7 +73,7 @@ Jarvis-Python-Voice-Assistant/
 
 
 
-\## Installation
+ Installation
 
 
 
@@ -140,7 +139,7 @@ python main.py
 
 
 
-\## Environment Variables
+ \Environment Variables
 
 
 
@@ -148,7 +147,7 @@ Store API keys in `key.env`. Never commit API keys or other sensitive credential
 
 
 
-\## Future Improvements
+ Future Improvements
 
 
 
@@ -162,11 +161,11 @@ Store API keys in `key.env`. Never commit API keys or other sensitive credential
 
 
 
-\## Author
+ Author
 
 
 
-\*\*Sri Harsha Nethi\*\*
+Sri Harsha Nethi
 
 
 
